@@ -1,0 +1,9 @@
+{
+  "item.prophunt.selection_wand": "Prop Hunt Selection Wand",
+  "category.prophunt": "Interactive Prop Hunt",
+  "key.prophunt.confirm_morph": "Confirm Selection & Morph",
+  "key.prophunt.toggle_lock": "Toggle Grid Lock",
+  "key.prophunt.toggle_ghost": "Toggle Ghost Freecam",
+  "key.prophunt.unmorph": "Unmorph to Human",
+  "key.prophunt.cycle_preset": "Cycle Saved Presets"
+}

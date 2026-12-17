@@ -1,0 +1,9 @@
+{
+  "item.prophunt.selection_wand": "躲猫猫选区魔杖",
+  "category.prophunt": "方块躲猫猫",
+  "key.prophunt.confirm_morph": "确认框选并原地变身",
+  "key.prophunt.toggle_lock": "锁定网格 / 解锁移动",
+  "key.prophunt.toggle_ghost": "灵魂出窍模式",
+  "key.prophunt.unmorph": "还原人形",
+  "key.prophunt.cycle_preset": "切换已保存的伪装预设"
+}

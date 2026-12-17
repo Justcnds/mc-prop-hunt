@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "prophunt",
+  "version": "1.0.0",
+  "name": "互动躲猫猫",
+  "description": "高自由度整栋建筑与方块伪装躲猫猫模组：支持自由圈选伪装体、原版互动保留、灵魂出窍观察视角及实时热加载。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/prophunt/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.prophunt.shell.PropHuntShellMod"
+    ],
+    "client": [
+      "com.prophunt.shell.PropHuntShellMod"
+    ],
+    "modmenu": [
+      "com.prophunt.shell.PropHuntModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "prophunt.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
